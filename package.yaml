@@ -1,0 +1,10 @@
+name: "text_file_reader"
+version: "0.1.0"
+description: "Text File Reader for reading text files and publishing their contents."
+maintainers:
+  - name: "fins"
+    email: "fins@sjtu.edu.cn"
+depends:
+  std_msgs: "system"
+licenses:
+  - "MIT"
